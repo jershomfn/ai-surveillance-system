@@ -8,3 +8,7 @@ __pycache__/
 train/
 valid/
 test/
+fire.v1i.yolov8/
+smart.py
+smart_surveil_live.py
+densityclustering.txt

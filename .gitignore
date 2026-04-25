@@ -1,0 +1,10 @@
+*.pt
+*.mp4
+*.wav
+runs/
+surveil_env/
+__pycache__/
+*.pyc
+train/
+valid/
+test/

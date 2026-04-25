@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['Fire', 'Smoke']
+
+roboflow:
+  workspace: jershoms-workspace
+  project: fire-h2gkf-5yte5
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/jershoms-workspace/fire-h2gkf-5yte5/dataset/1
